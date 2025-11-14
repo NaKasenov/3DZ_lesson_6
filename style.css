@@ -1,0 +1,68 @@
+@import url("https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&display=swap");
+
+body {
+  background-color: #79f2f2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  background-color: #a379f2;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  width: 90%;
+  max-width: 450px;
+  text-align: left;
+}
+
+.title {
+  font-family: "Comic Neue", cursive;
+  font-size: 36px;
+  color: #000;
+  margin-top: 0;
+  margin-bottom: 25px;
+  text-shadow: 1px 1px 0px rgba(255, 255, 255, 0.5);
+}
+
+textarea {
+  width: 100%;
+  min-height: 150px;
+  padding: 15px;
+  margin: 0 0 20px 0;
+  border: none;
+  border-radius: 5px;
+  box-sizing: border-box;
+  resize: none;
+  font-size: 18px;
+  outline: none;
+  font-family: Arial, sans-serif;
+}
+
+.counts-container {
+  display: flex;
+  justify-content: space-between;
+  font-size: 20px;
+  color: #fff;
+  align-items: baseline;
+}
+
+#currentCount,
+#remainingCount {
+  font-family: "Comic Neue", cursive;
+  font-size: 36px;
+  font-weight: 700;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+#currentCount {
+  color: #0000ff;
+}
+
+#remainingCount {
+  color: #ff004c;
+}
